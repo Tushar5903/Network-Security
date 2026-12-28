@@ -1,0 +1,6 @@
+[ 2026-12-28 15:46:34,333 ] 14 root - INFO - Initiale the data ingestion 
+[ 2026-12-28 15:46:39,394 ] 47 root - INFO - Dataset shape: (22110, 31)
+[ 2026-12-28 15:46:39,503 ] 67 root - INFO - Performing Train Test Split on the dataframe 
+[ 2026-12-28 15:46:39,504 ] 68 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2026-12-28 15:46:39,504 ] 71 root - INFO - Exporting train and test file path.
+[ 2026-12-28 15:46:39,569 ] 74 root - INFO - Exported the train and test file path

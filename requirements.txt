@@ -5,4 +5,4 @@ setuptools
 wheel
 pymongo
 certifi
-
+scikit-learn
