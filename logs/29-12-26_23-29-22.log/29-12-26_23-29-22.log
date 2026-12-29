@@ -1,0 +1,12 @@
+[ 2026-12-29 23:29:24,162 ] 15 root - INFO - Initiale the data ingestion 
+[ 2026-12-29 23:37:29,827 ] 47 root - INFO - Dataset shape: (22110, 31)
+[ 2026-12-29 23:37:29,968 ] 67 root - INFO - Performing Train Test Split on the dataframe 
+[ 2026-12-29 23:37:29,968 ] 68 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2026-12-29 23:37:29,969 ] 71 root - INFO - Exporting train and test file path.
+[ 2026-12-29 23:37:30,057 ] 74 root - INFO - Exported the train and test file path
+[ 2026-12-29 23:37:30,058 ] 17 root - INFO - Data ingestion is completed
+[ 2026-12-29 23:37:30,065 ] 20 root - INFO - Initiate data validation
+[ 2026-12-29 23:37:30,121 ] 31 root - INFO - Reuired number of columns: 2
+[ 2026-12-29 23:37:30,121 ] 32 root - INFO - Dataframe has columns: 31
+[ 2026-12-29 23:37:30,121 ] 31 root - INFO - Reuired number of columns: 2
+[ 2026-12-29 23:37:30,121 ] 32 root - INFO - Dataframe has columns: 31

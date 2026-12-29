@@ -6,3 +6,5 @@ wheel
 pymongo
 certifi
 scikit-learn
+pyaml
+dill
